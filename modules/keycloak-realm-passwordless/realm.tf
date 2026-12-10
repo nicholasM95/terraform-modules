@@ -31,13 +31,16 @@ resource "keycloak_openid_client_scope" "openid" {
 resource "keycloak_realm_optional_client_scopes" "optional_scopes" {
   realm_id = keycloak_realm.realm.id
 
-  optional_scopes = [
-    "address",
-    "phone",
-    "offline_access",
-    "microprofile-jwt",
-    "organization",
-    "service_account",
-    keycloak_openid_client_scope.openid.name
-  ]
+  optional_scopes = concat(
+    [
+      "address",
+      "phone",
+      "offline_access",
+      "microprofile-jwt",
+      "organization",
+      "service_account",
+      keycloak_openid_client_scope.openid.name
+    ],
+    [for scope in keycloak_openid_client_scope.audience : scope.name]
+  )
 }

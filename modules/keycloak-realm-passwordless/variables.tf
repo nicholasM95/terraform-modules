@@ -36,3 +36,9 @@ variable "realm_admin_permissions_enabled" {
   description = "Enables the use of fine grained permissions v2"
   default     = false
 }
+
+variable "audience_client_scopes" {
+  type        = list(string)
+  description = "client ids to offer as optional client scopes; a token issued with such a scope carries that client id in its audience"
+  default     = []
+}
