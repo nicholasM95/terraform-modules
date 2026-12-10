@@ -1,3 +1,9 @@
+# [1.27.0](https://github.com/nicholasM95/terraform-modules/compare/v1.26.26...v1.27.0) (2026-12-10)
+
+### Features
+
+* add kc-admin-api scope support to keycloak client resource server ([694fbc7](https://github.com/nicholasM95/terraform-modules/commit/694fbc7ea4aedb15bf6c6ae5530abf02c618ea09))
+
 ## [1.26.26](https://github.com/nicholasM95/terraform-modules/compare/v1.26.25...v1.26.26) (2026-12-05)
 
 ## [1.26.25](https://github.com/nicholasM95/terraform-modules/compare/v1.26.24...v1.26.25) (2026-12-04)
