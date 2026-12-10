@@ -1,3 +1,9 @@
+# [1.28.0](https://github.com/nicholasM95/terraform-modules/compare/v1.27.0...v1.28.0) (2026-12-10)
+
+### Features
+
+* add audience client scopes to keycloak realm ([a4b2a59](https://github.com/nicholasM95/terraform-modules/commit/a4b2a590c12a6403dcb56f3e6dce695d59689caa))
+
 # [1.27.0](https://github.com/nicholasM95/terraform-modules/compare/v1.26.26...v1.27.0) (2026-12-10)
 
 ### Features
