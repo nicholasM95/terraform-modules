@@ -52,3 +52,21 @@ variable "enable_manage_clients" {
   type    = bool
   default = false
 }
+
+variable "enable_admin_api" {
+  type        = bool
+  description = "add the kc-admin-api scope so the client can call the Keycloak Admin REST API (Keycloak 26.8+)"
+  default     = false
+}
+
+variable "default_scopes" {
+  type        = list(string)
+  description = "default client scopes kept on the client when enable_admin_api is true"
+  default     = ["acr", "basic", "email", "profile", "roles", "web-origins"]
+}
+
+variable "optional_scopes" {
+  type        = list(string)
+  description = "optional client scopes kept on the client when enable_admin_api is true"
+  default     = ["address", "microprofile-jwt", "offline_access", "organization", "phone"]
+}
