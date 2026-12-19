@@ -1,3 +1,5 @@
+## [1.28.1](https://github.com/nicholasM95/terraform-modules/compare/v1.28.0...v1.28.1) (2026-12-19)
+
 # [1.28.0](https://github.com/nicholasM95/terraform-modules/compare/v1.27.0...v1.28.0) (2026-12-10)
 
 ### Features
